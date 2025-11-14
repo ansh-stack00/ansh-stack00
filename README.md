@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **InstagramClone**
 
-- 🌱 I’m currently learning **DevOps**
+- 🌱 I’m currently learning **GenAi**
   
 - 💬 Ask me about **java,JavaScript,TypeScript,React.js node.js**
 
